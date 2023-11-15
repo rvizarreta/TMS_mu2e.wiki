@@ -31,3 +31,11 @@ run->MakeClass("myclass")
 
 This makes the analysis file `myclass.C` and `myclass.h`.
 
+Also, this root file can be downloaded from its remote source. First we need to copy it to our current work area:
+
+```bash
+xrdcp root://fndcadoor.fnal.gov/pnfs/fnal.gov/usr/mu2e/tape/phy-rec/rec/mu2e/CRV_wideband_cosmics/CRVWB-000-004-000/root/fb/27/rec.mu2e.CRV_wideband_cosmics.CRVWB-000-004-000.001365_000.root .
+
+```
+
+Now we can just download it if required.
